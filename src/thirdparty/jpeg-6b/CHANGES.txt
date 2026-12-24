@@ -1,0 +1,23 @@
+Changes to the Independent JPEG Group's jpeg-6b release (jpegsrc.v6b.tar.gz) in this copy
+=========================================================================================
+
+All other files of this folder are unmodified copies of the release (README.ijg is the
+release's README file).
+
+jconfig.h    jconfig.vc of the release, with NO_GETENV defined.
+jmorecfg.h   RGB_RED 2 and RGB_BLUE 0 (BGR pixel order).
+jpeglib.h    jpeg_common_fields gains alloc_hooks (struct jpeg_alloc_hooks: the application's
+             allocation and free functions); struct jpeg_error_mgr gains exit_func and
+             print_func; jpeg_std_error takes these two functions; jpeg_stdio_src is
+             replaced by jpeg_memory_src (unsigned char buffer, int length).
+jcapimin.c   jpeg_CreateCompress keeps alloc_hooks when it clears the object.
+jdapimin.c   jpeg_CreateDecompress keeps alloc_hooks when it clears the object.
+jmemnobs.c   jpeg_get_small, jpeg_get_large, jpeg_free_small and jpeg_free_large call alloc_hooks instead of
+             malloc and free.
+jerror.c     error_exit calls exit_func instead of exit(); output_message hands the text to
+             print_func instead of stderr or a message box; jpeg_std_error stores both.
+jdatasrc.c   the stdio source manager becomes a memory source: jpeg_memory_src reads a complete
+             JPEG image from the caller's buffer; there is no input buffer and no
+             fill_input_buffer method.
+
+This copy is compiled into light.dll and material.dll.

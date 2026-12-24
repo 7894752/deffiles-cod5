@@ -1,0 +1,104 @@
+{
+  "module": "aitype",
+  "original_sha256": "802a25b7e5049b80e64b4a51a0209c26529ec483461451766d1badb52fd9da06",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/Oy-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DAITYPE_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DAITYPE_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DAITYPE_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/aitype/aitype.cpp",
+      "obj": "aitype.obj",
+      "flags": "gs_ehsc",
+      "source_argument": ".\\aitype.cpp"
+    },
+    {
+      "source": "src/shared/vc8/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/shared/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc8/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_ehsc"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "43edba49",
+    "export.timestamp": "43edba49"
+  }
+}

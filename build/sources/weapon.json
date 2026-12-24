@@ -1,0 +1,56 @@
+{
+  "module": "weapon",
+  "original_sha256": "68cb4135a51f95767e612591f6c78963273e0ef488183be52667ff8bb480b5dc",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DWEAPON_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/shared/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/weapon/weapon.cpp",
+      "obj": "weapon.obj",
+      "flags": "gs"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "03edba49",
+    "export.timestamp": "03edba49"
+  }
+}

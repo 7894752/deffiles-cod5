@@ -1,0 +1,133 @@
+{
+  "module": "level",
+  "original_sha256": "b660d5b11eaa96f3a9e3186ced6f8fa010efddab9fc7014f7646acd77902859b",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_fast": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DLEVEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/fp:fast"
+    ],
+    "gs_ob2_fast": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob2",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DLEVEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/fp:fast"
+    ],
+    "gs_ehsc_fast": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DLEVEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/EHsc",
+      "/fp:fast"
+    ],
+    "gs_ehsc_ob2_fast": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob2",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DLEVEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/EHsc",
+      "/fp:fast"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs_fast"
+    },
+    {
+      "source": "src/universal/eval.cpp",
+      "obj": "eval.obj",
+      "flags": "gs_ehsc_fast"
+    },
+    {
+      "source": "src/level/level.cpp",
+      "obj": "level.obj",
+      "flags": "gs_fast"
+    },
+    {
+      "source": "src/level/q_parse.cpp",
+      "obj": "q_parse.obj",
+      "flags": "gs_ehsc_ob2_fast"
+    },
+    {
+      "source": "src/level/q_shared.cpp",
+      "obj": "q_shared.obj",
+      "flags": "gs_ob2_fast"
+    },
+    {
+      "source": "src/level/com_math_anglevectors.cpp",
+      "obj": "com_math_anglevectors.obj",
+      "flags": "gs_fast"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000",
+    "/DEBUG",
+    "/OPT:REF",
+    "/OPT:ICF",
+    "/INCREMENTAL:NO",
+    "/PDBALTPATH:D:\\cod5\\cod\\cod5modtools\\deffiles\\level.pdb"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "37edba49",
+    "export.timestamp": "37edba49",
+    "debug.0.type2.size68.timestamp": "37edba49",
+    "debug.0.type2.size68.rsds.guid": "b905b0c2fd2cbd4fb112f973869a3b96",
+    "debug.0.type2.size68.rsds.age": "01000000"
+  }
+}

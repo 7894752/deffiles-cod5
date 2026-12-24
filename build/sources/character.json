@@ -1,0 +1,104 @@
+{
+  "module": "character",
+  "original_sha256": "c1006004f7da833e46080505e35c20fcd89b65fd746da0969a6eb27f991227a9",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/Oy-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DCHARACTER_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/vc8/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/character/character.cpp",
+      "obj": "character.obj",
+      "flags": "gs_ehsc",
+      "source_argument": ".\\character.cpp"
+    },
+    {
+      "source": "src/character/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc8/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_ehsc"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "ceecba49",
+    "export.timestamp": "ceecba49"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "module": "xmodel",
+  "original_sha256": "0ea5154cd2ca5896efd6a0f75dbd2c009d295db4ab4e80877ac5284b0de36915",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXMODEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ],
+    "gs_ehs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXMODEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/EHs"
+    ],
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DXMODEL_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE",
+      "/EHsc"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/xmodel/animation.cpp",
+      "obj": "animation.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/xconverter/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/xmodel/buildmds.cpp",
+      "obj": "buildmds.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/xmodel/cmdlib.cpp",
+      "obj": "cmdlib.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xmodel/collvec.cpp",
+      "obj": "collvec.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xmodel/com_math.cpp",
+      "obj": "com_math.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/universal/com_math_anglevectors.cpp",
+      "obj": "com_math_anglevectors.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/thirdparty/rsa_md4_1991_1992/md4.cpp",
+      "obj": "md4.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xconverter/q_parse.cpp",
+      "obj": "q_parse.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/xmodel/q_shared.cpp",
+      "obj": "q_shared.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xconverter/script.cpp",
+      "obj": "script.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/xmodel/surfaceflags.cpp",
+      "obj": "surfaceflags.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xmodel/tangentspace.cpp",
+      "obj": "tangentspace.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xmodel/xmodelconverter.cpp",
+      "obj": "xmodelconverter.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/xmodel/model_physics.cpp",
+      "obj": "model_physics.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xanim/model_export.cpp",
+      "obj": "model_export.obj",
+      "flags": "gs_ehs"
+    },
+    {
+      "source": "src/xmodel/model_lod.cpp",
+      "obj": "model_lod.obj",
+      "flags": "gs_ehs"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "${DXSDK_MAR2008}/Lib/x86/d3dx9.lib",
+    "winmm.lib",
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "3bedba49",
+    "export.timestamp": "3bedba49"
+  }
+}

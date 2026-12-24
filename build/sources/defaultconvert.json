@@ -1,0 +1,51 @@
+{
+  "module": "defaultconvert",
+  "original_sha256": "23ab879343b6be0b1df8a1acda5b2e1de3df7c41e0d0baafacc4f5cf09068bbe",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DDEFAULTCONVERT_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/stdafx.cpp",
+      "obj": "stdafx.obj",
+      "flags": "gs"
+    },
+    {
+      "source": "src/defaultconvert/defaultconvert.cpp",
+      "obj": "defaultconvert.obj",
+      "flags": "gs"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "74ecba49",
+    "export.timestamp": "74ecba49"
+  }
+}

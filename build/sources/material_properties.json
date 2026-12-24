@@ -1,0 +1,87 @@
+{
+  "module": "material_properties",
+  "original_sha256": "782a56ccca07115b28deac96855b31fd945d1945c976c338bbbadb119f8c755b",
+  "toolchain": "vc8",
+  "compile_flag_sets": {
+    "gs_eh": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GS",
+      "/EHsc",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_PROPERTIES_EXPORTS",
+      "/D_CRT_SECURE_NO_DEPRECATE"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/com_shared.cpp",
+      "obj": "com_shared.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/image_utils.cpp",
+      "obj": "image_utils.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/material_properties.cpp",
+      "obj": "material_properties.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/thirdparty/rsa_md4_1991_1992/md4.cpp",
+      "obj": "md4.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/mtl_surf_parms.cpp",
+      "obj": "mtl_surf_parms.obj",
+      "flags": "gs_eh"
+    },
+    {
+      "source": "src/material_properties/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_eh"
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000",
+    "/DEBUG",
+    "/OPT:REF",
+    "/OPT:ICF",
+    "/PDBALTPATH:D:\\cod5\\cod\\cod5modtools\\deffiles\\material_properties.pdb"
+  ],
+  "link_libraries": [
+    "kernel32.lib"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "include_dirs": [
+    "${DXSDK_AUG2007}/Include"
+  ],
+  "original_stamp": {
+    "coff.timestamp": "7fedba49",
+    "export.timestamp": "7fedba49",
+    "debug.0.type2.size82.timestamp": "7fedba49",
+    "debug.0.type2.size82.rsds.guid": "c59d7064d74cd44daa50c01b704c55f5",
+    "debug.0.type2.size82.rsds.age": "01000000"
+  }
+}

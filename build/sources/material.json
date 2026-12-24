@@ -1,0 +1,710 @@
+{
+  "module": "material",
+  "original_sha256": "f9af7e38829533b57041687c4406b13ea7e253aecd59cd474dde6d2ac862bcd9",
+  "toolchain": "vc8",
+  "components": {
+    "nvdxt_7_83": {
+      "toolchain": "vc71",
+      "source_prefix": "src/thirdparty/nvdxt_7_83/",
+      "include_dirs_after": [
+        "${DXSDK_DEC2004}/Include",
+        "src/thirdparty/nvdxt_inc",
+        "${NVDDS}/inc"
+      ]
+    }
+  },
+  "compile_flag_sets": {
+    "gs_ehsc": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_EXPORTS",
+      "/GS",
+      "/EHsc"
+    ],
+    "gs_ehsc_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_EXPORTS",
+      "/GS",
+      "/EHsc"
+    ],
+    "gs_ehs_oyoff": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_EXPORTS",
+      "/GS",
+      "/EHs"
+    ],
+    "jpeg_mt_gs_ob1": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob1",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_EXPORTS",
+      "/GS"
+    ],
+    "nvdxt_mt_nogs_ehsc_ob2": [
+      "/nologo",
+      "/c",
+      "/O2",
+      "/Ob2",
+      "/GF",
+      "/Gy",
+      "/MT",
+      "/GL-",
+      "/DWIN32",
+      "/DNDEBUG",
+      "/D_WINDOWS",
+      "/D_USRDLL",
+      "/DMATERIAL_EXPORTS",
+      "/EHsc"
+    ]
+  },
+  "translation_units": [
+    {
+      "source": "src/shared/vc8/assertive.cpp",
+      "obj": "assertive.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/buildnumber.c",
+      "obj": "buildnumber.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/engine/universal/com_math.cpp",
+      "obj": "com_math.obj",
+      "flags": "gs_ehs_oyoff"
+    },
+    {
+      "source": "src/engine/universal/com_math_anglevectors.cpp",
+      "obj": "com_math_anglevectors.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/engine/universal/com_shared.cpp",
+      "obj": "com_shared.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material/compile.cpp",
+      "obj": "compile.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/parser/eval.cpp",
+      "obj": "eval.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/filebuffer.cpp",
+      "obj": "filebuffer.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_composite.cpp",
+      "obj": "image_composite.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_load.cpp",
+      "obj": "image_load.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_save.cpp",
+      "obj": "image_save.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_format_mapping.cpp",
+      "obj": "image_format_mapping.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_save_pc.cpp",
+      "obj": "image_save_pc.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material/image_utils.cpp",
+      "obj": "image_utils.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/image_wavelet.cpp",
+      "obj": "image_wavelet.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material/material.cpp",
+      "obj": "material.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/thirdparty/rsa_md4_1991_1992/md4.cpp",
+      "obj": "md4.obj",
+      "flags": "gs_ehsc"
+    },
+    {
+      "source": "src/material/mtl_surf_parms.cpp",
+      "obj": "mtl_surf_parms.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/parser/parse.cpp",
+      "obj": "parse.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material/profile.cpp",
+      "obj": "profile.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/material_common/r_cubemap_utils.cpp",
+      "obj": "r_cubemap_utils.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/shared/vc8/utils.cpp",
+      "obj": "utils.obj",
+      "flags": "gs_ehsc_oyoff"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcapimin.c",
+      "obj": "jcapimin.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcapistd.c",
+      "obj": "jcapistd.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jccoefct.c",
+      "obj": "jccoefct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jccolor.c",
+      "obj": "jccolor.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcdctmgr.c",
+      "obj": "jcdctmgr.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jchuff.c",
+      "obj": "jchuff.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcinit.c",
+      "obj": "jcinit.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcmainct.c",
+      "obj": "jcmainct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcmarker.c",
+      "obj": "jcmarker.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcmaster.c",
+      "obj": "jcmaster.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcomapi.c",
+      "obj": "jcomapi.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcparam.c",
+      "obj": "jcparam.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcphuff.c",
+      "obj": "jcphuff.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcprepct.c",
+      "obj": "jcprepct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jcsample.c",
+      "obj": "jcsample.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jctrans.c",
+      "obj": "jctrans.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdapimin.c",
+      "obj": "jdapimin.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdapistd.c",
+      "obj": "jdapistd.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdatadst.c",
+      "obj": "jdatadst.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdatasrc.c",
+      "obj": "jdatasrc.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdcoefct.c",
+      "obj": "jdcoefct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdcolor.c",
+      "obj": "jdcolor.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jddctmgr.c",
+      "obj": "jddctmgr.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdhuff.c",
+      "obj": "jdhuff.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdinput.c",
+      "obj": "jdinput.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdmainct.c",
+      "obj": "jdmainct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdmarker.c",
+      "obj": "jdmarker.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdmaster.c",
+      "obj": "jdmaster.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdmerge.c",
+      "obj": "jdmerge.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdphuff.c",
+      "obj": "jdphuff.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdpostct.c",
+      "obj": "jdpostct.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdsample.c",
+      "obj": "jdsample.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jdtrans.c",
+      "obj": "jdtrans.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jerror.c",
+      "obj": "jerror.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jfdctflt.c",
+      "obj": "jfdctflt.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jfdctfst.c",
+      "obj": "jfdctfst.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jfdctint.c",
+      "obj": "jfdctint.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jidctflt.c",
+      "obj": "jidctflt.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jidctfst.c",
+      "obj": "jidctfst.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jidctint.c",
+      "obj": "jidctint.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jidctred.c",
+      "obj": "jidctred.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jmemmgr.c",
+      "obj": "jmemmgr.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jmemnobs.c",
+      "obj": "jmemnobs.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jquant1.c",
+      "obj": "jquant1.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jquant2.c",
+      "obj": "jquant2.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/jpeg-6b/jutils.c",
+      "obj": "jutils.obj",
+      "flags": "jpeg_mt_gs_ob1"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/dxtlib.cpp",
+      "obj": "dxtlib.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/ReadDXT.cpp",
+      "obj": "ReadDXT.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/fpReadDXT.cpp",
+      "obj": "fpReadDXT.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/zoom_image.cpp",
+      "obj": "zoom_image.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/zoom.cpp",
+      "obj": "zoom.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/zfloat.cpp",
+      "obj": "zfloat.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/window.cpp",
+      "obj": "window.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/filt.cpp",
+      "obj": "filt.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/rgbe.cpp",
+      "obj": "rgbe.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/fp.cpp",
+      "obj": "fp.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/dxt_interface.cpp",
+      "obj": "dxt_interface.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/Compdcmp.cpp",
+      "obj": "Compdcmp.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/scanline.cpp",
+      "obj": "scanline.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/NVI_NormalMapMaker32F.cpp",
+      "obj": "NVI_NormalMapMaker32F.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/NVI_Image32F.cpp",
+      "obj": "NVI_Image32F.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/NVI_Image.cpp",
+      "obj": "NVI_Image.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/NVI_Convolution.cpp",
+      "obj": "NVI_Convolution.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/NormalMapGenFloat.cpp",
+      "obj": "NormalMapGenFloat.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/wu.cpp",
+      "obj": "wu.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/palette.cpp",
+      "obj": "palette.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_Vqinit.cpp",
+      "obj": "pal_Vqinit.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_Vqexp.cpp",
+      "obj": "pal_Vqexp.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_Vqcmap.cpp",
+      "obj": "pal_Vqcmap.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_Vq.cpp",
+      "obj": "pal_Vq.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_Kd.cpp",
+      "obj": "pal_Kd.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/pal_dither.cpp",
+      "obj": "pal_dither.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/unsharp.cpp",
+      "obj": "unsharp.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/sharpen.cpp",
+      "obj": "sharpen.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/funsharp.cpp",
+      "obj": "funsharp.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/fsharpen.cpp",
+      "obj": "fsharpen.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/fastDXTC.cpp",
+      "obj": "fastDXTC.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/DXTregistry.cpp",
+      "obj": "DXTregistry.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    },
+    {
+      "source": "src/thirdparty/nvdxt_7_83/dxt_compress.cpp",
+      "obj": "dxt_compress.obj",
+      "flags": "nvdxt_mt_nogs_ehsc_ob2",
+      "component": "nvdxt_7_83"
+    }
+  ],
+  "static_libraries": [
+    {
+      "name": "nvDXTlibMT",
+      "members": [
+        "dxtlib.obj",
+        "ReadDXT.obj",
+        "fpReadDXT.obj",
+        "zoom_image.obj",
+        "zoom.obj",
+        "zfloat.obj",
+        "window.obj",
+        "filt.obj",
+        "rgbe.obj",
+        "fp.obj",
+        "dxt_interface.obj",
+        "Compdcmp.obj",
+        "scanline.obj",
+        "NVI_NormalMapMaker32F.obj",
+        "NVI_Image32F.obj",
+        "NVI_Image.obj",
+        "NVI_Convolution.obj",
+        "NormalMapGenFloat.obj",
+        "wu.obj",
+        "palette.obj",
+        "pal_Vqinit.obj",
+        "pal_Vqexp.obj",
+        "pal_Vqcmap.obj",
+        "pal_Vq.obj",
+        "pal_Kd.obj",
+        "pal_dither.obj",
+        "unsharp.obj",
+        "sharpen.obj",
+        "funsharp.obj",
+        "fsharpen.obj",
+        "fastDXTC.obj",
+        "DXTregistry.obj",
+        "dxt_compress.obj"
+      ]
+    }
+  ],
+  "link_flags": [
+    "/nologo",
+    "/DLL",
+    "/BASE:0x10000000",
+    "/LIBPATH:lib"
+  ],
+  "link_libraries": [
+    "winmm.lib",
+    "kernel32.lib",
+    "user32.lib",
+    "gdi32.lib",
+    "advapi32.lib"
+  ],
+  "include_dirs_first": [
+    "src/material_common"
+  ],
+  "include_dirs": [
+    "${DXSDK_AUG2007}/Include",
+    "src/thirdparty/nvdxt_inc",
+    "${NVDDS}/inc"
+  ],
+  "manifest_resource": {
+    "source": "src/shared/vc8/dll.manifest",
+    "resource_id": 2
+  },
+  "original_stamp": {
+    "coff.timestamp": "43edba49",
+    "export.timestamp": "43edba49"
+  }
+}
