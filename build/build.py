@@ -33,7 +33,7 @@ LOCATIONS = [
     ("dxsdk-dec2004", "DEFFILES_DXSDK_DEC2004", "DirectX 9.0c SDK (December 2004) folder with Include/"),
     ("dxsdk-aug2007", "DEFFILES_DXSDK_AUG2007", "DirectX SDK (August 2007) folder with Include/"),
     ("nvdds", "DEFFILES_NVDDS", "LIBS folder of NVIDIA DDS Utilities 7.83.0629.1500 with inc/"),
-    ("dxsdk-mar2008", "DEFFILES_DXSDK_MAR2008", "DirectX SDK (March 2008) folder with Include/ and Lib/x86/"),
+    ("dxsdk-mar2008", "DEFFILES_DXSDK_MAR2008", "DirectX SDK (March 2008) folder with Lib/x86/d3dx9.lib"),
     ("originals", "DEFFILES_ORIGINALS", "optional folder with the original DLLs, for a byte comparison"),
 ]
 PLACEHOLDER = re.compile(r"\$\{([A-Z0-9_]+)\}")

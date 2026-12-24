@@ -87,7 +87,7 @@ memory routines.
 | `--sdk8` | `DEFFILES_SDK8` | Microsoft Platform SDK for Windows Server 2003 R2 (March 2006): `Include/`, `Lib/` | all plugins |
 | `--dxsdk-dec2004` | `DEFFILES_DXSDK_DEC2004` | DirectX 9.0c SDK (December 2004): `Include/` | nvDXT objects of `light.dll` and `material.dll` |
 | `--dxsdk-aug2007` | `DEFFILES_DXSDK_AUG2007` | DirectX SDK (August 2007): `Include/` | `light.dll`, `material.dll`, `material_properties.dll` |
-| `--dxsdk-mar2008` | `DEFFILES_DXSDK_MAR2008` | DirectX SDK (March 2008): `Include/`, `Lib/x86/d3dx9.lib` (89,568 bytes, `1109b00c0be19c1310fb4f61835edc238356da7e96a208530c649b68a46ab9b7`) | `xmodel.dll` |
+| `--dxsdk-mar2008` | `DEFFILES_DXSDK_MAR2008` | DirectX SDK (March 2008): `Lib/x86/d3dx9.lib` (89,568 bytes, `1109b00c0be19c1310fb4f61835edc238356da7e96a208530c649b68a46ab9b7`) | `xmodel.dll` |
 | `--nvdds` | `DEFFILES_NVDDS` | `LIBS` folder of NVIDIA DDS Utilities 7.83.0629.1500: `inc/` | `light.dll`, `material.dll` |
 | `--originals` | `DEFFILES_ORIGINALS` | optional: your own copies of the original DLLs | comparison only |
 
